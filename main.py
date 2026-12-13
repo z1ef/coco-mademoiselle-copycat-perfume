@@ -11,9 +11,10 @@ ease for a beginner, and an idea of its own):
 - Public notes only: Sicilian orange and bergamot on top; May
   rose, jasmine and lychee in the heart; patchouli, vetiver,
   vanilla and white musk at the base.
-- Original twist: staged maceration. The heart and base rest in
-  alcohol for 7 days first, the citrus goes in last, so the top
-  stays bright instead of fading into the patchouli.
+- Original twist: same-day staged mixing. The heart and base rest
+  in alcohol for 2 hours first, the citrus goes in last, then the
+  blend rests overnight, so the top stays bright instead of fading
+  into the patchouli - mixed on Saturday, worn on Sunday.
 - Ordinary hobby supplies only: fragrance oils, perfumer's
   alcohol, a 0.01 g kitchen scale, a glass spray bottle.
 """
@@ -31,10 +32,10 @@ ENTRY = (
     "rose fragrance oil 0.80 g, jasmine fragrance oil 0.60 g, lychee "
     "fragrance oil 0.30 g. Add perfumer's alcohol 25.50 g, cap, "
     "shake 30 seconds.\n"
-    "My twist: rest this heart over its base 7 days in a dark cupboard, "
-    "shaking daily. On day 7 add the top: sweet orange oil 0.90 g, bergamot "
-    "FCF oil 0.70 g - citrus added last stays bright. Rest 7 more "
-    "days, filter if cloudy, spray.\n"
+    "My twist: let the heart sit on its base for 2 hours in the dark. "
+    "Then add the top: sweet orange oil 0.90 g, bergamot FCF "
+    "oil 0.70 g - citrus goes in last so it stays bright. Leave "
+    "overnight, filter if cloudy, and spray the next day.\n"
     "Patch-test first; keep off broken skin, away from flame. Citrus "
     "opens, rose-jasmine-lychee blooms, patchouli-vetiver-vanilla-musk "
     "remains."
